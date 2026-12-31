@@ -18,6 +18,4 @@ A shared wishlist that helps families avoid buying the same gift twice. The [Pin
 
 ## Let's connect
 
-I'm interested in remote senior frontend roles focused on design systems, accessibility, and developer tools.
-
 [LinkedIn](https://www.linkedin.com/in/alex-capote/) · [Email](mailto:imacrm10@gmail.com) · [Instagram](https://instagram.com/alexkpot)
